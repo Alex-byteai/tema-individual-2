@@ -1,0 +1,25 @@
+# Directories
+mlruns/
+models/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data files (keep download script)
+data/*.csv
+!data/download_data.py
+
+# Virtual environment
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
